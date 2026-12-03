@@ -2,3 +2,13 @@
   text-align: center;
   overflow: auto;
 }
+
+// Boutons des réseaux : passent à la ligne sur petit écran au lieu de
+// déborder (pas de défilement horizontal).
+.contacts {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  max-width: 100%;
+}
